@@ -10,7 +10,9 @@ return {
 		"hrsh7th/nvim-cmp",
 		config = function()
 			local cmp = require("cmp")
-			require("luasnip.loaders.from_vscode").lazy_load()
+			require("luasnip.loaders.from_vscode").lazy_load() -- friendly-snippets
+			-- My own snippets, in VS Code format (see snippets/package.json)
+			require("luasnip.loaders.from_vscode").lazy_load({ paths = { vim.fn.stdpath("config") .. "/snippets" } })
 
 			cmp.setup({
 				snippet = {
