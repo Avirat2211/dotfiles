@@ -11,11 +11,7 @@ return {
 				null_ls.builtins.diagnostics.golangci_lint,
 
 				null_ls.builtins.formatting.prettierd,
-				null_ls.builtins.diagnostics.eslint_d,
-				null_ls.builtins.code_actions.eslint_d,
-
-				null_ls.builtins.formatting.ruff,
-				null_ls.builtins.diagnostics.ruff,
+				-- Python: the ruff language server handles linting and formatting
 			},
 		})
 		vim.keymap.set("n", "<leader>gf", vim.lsp.buf.format, { desc = "format" })
